@@ -1,0 +1,2809 @@
+{
+  "clients": {
+    "fe852073fd05": {
+      "id": "fe852073fd05",
+      "service": "milliy",
+      "phone": "+998444444444",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T18:23:19.097Z",
+      "updatedAt": "2026-03-31T18:23:19.097Z",
+      "submissions": {
+        "phone": {
+          "value": "+998444444444",
+          "at": "2026-03-31T18:23:19.097Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T18:23:19.097Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T18:23:19.097Z"
+        }
+      ]
+    },
+    "800d027a477b": {
+      "id": "800d027a477b",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:15:48.633Z",
+      "updatedAt": "2026-03-31T19:15:48.633Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:15:48.633Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:15:48.633Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:15:48.633Z"
+        }
+      ]
+    },
+    "375dc5b07101": {
+      "id": "375dc5b07101",
+      "service": "milliy",
+      "phone": "+380456789123",
+      "status": "waiting",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "age",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:21:39.377Z",
+      "updatedAt": "2026-03-31T19:26:14.117Z",
+      "submissions": {
+        "phone": {
+          "value": "+380456789123",
+          "at": "2026-03-31T19:21:39.377Z"
+        },
+        "age": {
+          "value": "2588",
+          "at": "2026-03-31T19:26:14.117Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:21:39.377Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:21:39.377Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:21:42.960Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:21:42.968Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T19:26:14.117Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T19:26:14.117Z"
+        }
+      ]
+    },
+    "af16f0c68055": {
+      "id": "af16f0c68055",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "age",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:26:32.890Z",
+      "updatedAt": "2026-03-31T19:33:03.335Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:26:32.890Z"
+        },
+        "age": {
+          "value": "5555",
+          "at": "2026-03-31T19:33:03.335Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:26:32.890Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:26:32.890Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:26:38.035Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:26:38.037Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T19:33:03.335Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T19:33:03.335Z"
+        }
+      ]
+    },
+    "fade2939b2fd": {
+      "id": "fade2939b2fd",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:34:11.400Z",
+      "updatedAt": "2026-03-31T19:39:05.451Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:34:11.400Z"
+        },
+        "age": {
+          "value": "2222",
+          "at": "2026-03-31T19:34:49.692Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:34:11.400Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:34:11.400Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:34:46.088Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:34:46.089Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T19:34:49.693Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T19:34:49.693Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:39:05.451Z"
+        }
+      ]
+    },
+    "e623d32f4163": {
+      "id": "e623d32f4163",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:40:04.188Z",
+      "updatedAt": "2026-03-31T19:40:07.257Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:40:04.188Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:40:04.188Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:40:04.188Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:40:07.255Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:40:07.256Z"
+        }
+      ]
+    },
+    "a47aefecb88a": {
+      "id": "a47aefecb88a",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:44:00.945Z",
+      "updatedAt": "2026-03-31T19:44:03.681Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:44:00.945Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:44:00.945Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:44:00.945Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:44:03.679Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:44:03.681Z"
+        }
+      ]
+    },
+    "c5d24ad8436d": {
+      "id": "c5d24ad8436d",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:44:57.090Z",
+      "updatedAt": "2026-03-31T19:45:02.161Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:44:57.090Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:44:57.090Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:44:57.090Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:45:02.158Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:45:02.161Z"
+        }
+      ]
+    },
+    "18d8c9af6d7a": {
+      "id": "18d8c9af6d7a",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "call",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T19:46:24.434Z",
+      "updatedAt": "2026-03-31T20:56:53.255Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T19:46:24.434Z"
+        },
+        "age": {
+          "value": "5559",
+          "at": "2026-03-31T20:55:35.666Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T19:46:24.434Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T19:46:24.434Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T19:46:27.957Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T19:46:27.962Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T19:54:55.450Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T19:54:55.450Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:23:49.958Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T20:23:58.138Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T20:23:58.138Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:24:07.054Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:42:20.143Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:54:37.567Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:54:39.992Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T20:55:35.666Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T20:55:35.666Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:55:38.733Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:56:49.950Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T20:56:53.255Z"
+        }
+      ]
+    },
+    "6c67e83ecde0": {
+      "id": "6c67e83ecde0",
+      "service": "milliy",
+      "phone": "+380983394384",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "name",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:04:37.365Z",
+      "updatedAt": "2026-03-31T21:16:05.342Z",
+      "submissions": {
+        "phone": {
+          "value": "+380983394384",
+          "at": "2026-03-31T21:04:37.365Z"
+        },
+        "name": {
+          "value": "aaaaaaaa",
+          "at": "2026-03-31T21:06:48.940Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:04:37.365Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:04:37.365Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:04:43.274Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:04:43.283Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:04:46.247Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:04:50.446Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-03-31T21:06:48.940Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T21:06:48.940Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:06:55.073Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:10:03.400Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:10:07.444Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:10:35.492Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:11:01.020Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:15:42.077Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:15:44.995Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:15:47.363Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:15:51.356Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_reject",
+          "at": "2026-03-31T21:15:54.359Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:15:57.416Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:16:05.342Z"
+        }
+      ]
+    },
+    "a39b60a2a39a": {
+      "id": "a39b60a2a39a",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:28:31.438Z",
+      "updatedAt": "2026-03-31T21:30:08.091Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T21:28:31.438Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:28:31.438Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:28:31.438Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:28:34.170Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:28:34.181Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:28:36.796Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:28:41.541Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:28:43.767Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:30:08.091Z"
+        }
+      ]
+    },
+    "f7a0b3f6b0ae": {
+      "id": "f7a0b3f6b0ae",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:30:15.789Z",
+      "updatedAt": "2026-03-31T21:33:53.773Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T21:30:15.789Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:30:15.789Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:30:15.789Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:30:18.020Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:30:18.026Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:30:20.353Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:30:23.470Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:33:53.773Z"
+        }
+      ]
+    },
+    "6ec85e8a7a0f": {
+      "id": "6ec85e8a7a0f",
+      "service": "milliy",
+      "phone": "+380123123123",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:42:45.016Z",
+      "updatedAt": "2026-03-31T21:42:45.016Z",
+      "submissions": {
+        "phone": {
+          "value": "+380123123123",
+          "at": "2026-03-31T21:42:45.016Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:42:45.016Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:42:45.016Z"
+        }
+      ]
+    },
+    "e127ef624756": {
+      "id": "e127ef624756",
+      "service": "milliy",
+      "phone": "+380123123123",
+      "status": "approved",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:43:04.811Z",
+      "updatedAt": "2026-03-31T21:45:41.109Z",
+      "submissions": {
+        "phone": {
+          "value": "+380123123123",
+          "at": "2026-03-31T21:43:04.811Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:43:04.811Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:43:04.811Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:43:08.724Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:43:08.742Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:43:12.397Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:43:15.763Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:43:20.754Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:45:33.975Z"
+        },
+        {
+          "type": "status_change",
+          "status": "unavailable",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:45:35.394Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-03-31T21:45:38.647Z"
+        },
+        {
+          "type": "status_change",
+          "status": "approved",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:45:41.109Z"
+        }
+      ]
+    },
+    "ba32ee214968": {
+      "id": "ba32ee214968",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:48:19.499Z",
+      "updatedAt": "2026-03-31T21:50:23.046Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-03-31T21:48:19.499Z"
+        },
+        "age": {
+          "value": "5555",
+          "at": "2026-03-31T21:48:32.239Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:48:19.499Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:48:19.499Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:48:26.868Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:48:26.873Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T21:48:32.239Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T21:48:32.239Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:48:34.581Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:50:23.046Z"
+        }
+      ]
+    },
+    "da72060911a0": {
+      "id": "da72060911a0",
+      "service": "milliy",
+      "phone": "+380121212121",
+      "status": "approved",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:51:04.430Z",
+      "updatedAt": "2026-03-31T21:51:21.616Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121212121",
+          "at": "2026-03-31T21:51:04.430Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:51:04.430Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:51:04.430Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:51:07.542Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:51:07.544Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:51:10.261Z"
+        },
+        {
+          "type": "status_change",
+          "status": "unavailable",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:51:15.054Z"
+        },
+        {
+          "type": "status_change",
+          "status": "approved",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:51:17.184Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-03-31T21:51:18.648Z"
+        },
+        {
+          "type": "status_change",
+          "status": "approved",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:51:21.615Z"
+        }
+      ]
+    },
+    "4534a87b0afc": {
+      "id": "4534a87b0afc",
+      "service": "milliy",
+      "phone": "+380121212222",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "Будь ласка, перевірте правильність введених даних.",
+      "createdAt": "2026-03-31T21:52:52.711Z",
+      "updatedAt": "2026-03-31T21:54:26.321Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121212222",
+          "at": "2026-03-31T21:52:52.711Z"
+        },
+        "age": {
+          "value": "6666",
+          "at": "2026-03-31T21:53:07.847Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:52:52.711Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:52:52.711Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:52:57.223Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:52:57.226Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T21:53:07.847Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T21:53:07.847Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:12.746Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:16.413Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:20.364Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:21.598Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:22.736Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:53:27.936Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:54:20.953Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:54:23.889Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-03-31T21:54:26.320Z"
+        }
+      ]
+    },
+    "32135c2b4aab": {
+      "id": "32135c2b4aab",
+      "service": "milliy",
+      "phone": "+380121212111",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-03-31T21:55:06.350Z",
+      "updatedAt": "2026-03-31T22:01:07.024Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121212111",
+          "at": "2026-03-31T21:55:06.350Z"
+        },
+        "age": {
+          "value": "2229",
+          "at": "2026-03-31T21:59:24.620Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-03-31T21:55:06.350Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-03-31T21:55:06.350Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-03-31T21:55:11.353Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:11.369Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T21:55:14.649Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T21:55:14.649Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:19.183Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:22.606Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:37.038Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:38.536Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:55:41.397Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-03-31T21:55:44.328Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-03-31T21:59:24.620Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-03-31T21:59:24.620Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:59:29.451Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:59:32.495Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T21:59:35.342Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-03-31T22:01:07.024Z"
+        }
+      ]
+    },
+    "f5eeef260988": {
+      "id": "f5eeef260988",
+      "service": "milliy",
+      "phone": "+380111111111",
+      "status": "name",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-01T18:53:06.196Z",
+      "updatedAt": "2026-04-01T18:57:00.567Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-01T18:53:06.196Z"
+        },
+        "age": {
+          "value": "2228",
+          "at": "2026-04-01T18:56:44.903Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T18:53:06.196Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T18:53:06.196Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T18:53:10.225Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:53:10.228Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T18:53:12.419Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T18:53:12.419Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:53:14.643Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:53:17.913Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:53:22.278Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:56:22.698Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-04-01T18:56:27.527Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:56:32.862Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-04-01T18:56:34.541Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T18:56:44.903Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T18:56:44.903Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-04-01T18:56:51.624Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:56:58.781Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:57:00.567Z"
+        }
+      ]
+    },
+    "cd45d77be12e": {
+      "id": "cd45d77be12e",
+      "service": "abank",
+      "phone": "+380222222222",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T18:58:39.813Z",
+      "updatedAt": "2026-04-01T18:58:56.479Z",
+      "submissions": {
+        "phone": {
+          "value": "+380222222222",
+          "at": "2026-04-01T18:58:39.813Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T18:58:39.813Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T18:58:39.813Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T18:58:42.983Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:58:42.996Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:58:45.389Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:58:47.595Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:58:56.479Z"
+        }
+      ]
+    },
+    "f35f0b68b360": {
+      "id": "f35f0b68b360",
+      "service": "abank",
+      "phone": "+380222222222",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T18:59:09.958Z",
+      "updatedAt": "2026-04-01T18:59:21.435Z",
+      "submissions": {
+        "phone": {
+          "value": "+380222222222",
+          "at": "2026-04-01T18:59:09.958Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T18:59:09.958Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T18:59:09.958Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T18:59:17.028Z"
+        },
+        {
+          "type": "status_change",
+          "status": "unavailable",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:59:17.031Z"
+        },
+        {
+          "type": "status_change",
+          "status": "call",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:59:19.696Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T18:59:21.435Z"
+        }
+      ]
+    },
+    "ce0080e7151c": {
+      "id": "ce0080e7151c",
+      "service": "abank",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:02:03.504Z",
+      "updatedAt": "2026-04-01T19:02:03.504Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-01T19:02:03.504Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:02:03.504Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:02:03.504Z"
+        }
+      ]
+    },
+    "838284f0b550": {
+      "id": "838284f0b550",
+      "service": "abank",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:03:28.940Z",
+      "updatedAt": "2026-04-01T19:03:59.466Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-01T19:03:59.466Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:03:28.940Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:03:28.940Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:03:36.183Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:36.191Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:37.911Z"
+        },
+        {
+          "type": "status_change",
+          "status": "unavailable",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:40.012Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:42.061Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:43.700Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-04-01T19:03:45.229Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:46.671Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:03:53.251Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:03:59.466Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:03:59.466Z"
+        }
+      ]
+    },
+    "ae819691dd18": {
+      "id": "ae819691dd18",
+      "service": "abank",
+      "phone": "+380111111111",
+      "status": "welcome",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:09:05.396Z",
+      "updatedAt": "2026-04-01T19:09:21.963Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-01T19:09:05.396Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:09:05.396Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:09:05.396Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:09:09.593Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:09.596Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:11.508Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:14.126Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:16.039Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:20.058Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:09:21.963Z"
+        }
+      ]
+    },
+    "0f321e813e3b": {
+      "id": "0f321e813e3b",
+      "service": "abank",
+      "phone": "+380333333333",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:13:49.008Z",
+      "updatedAt": "2026-04-01T19:14:01.484Z",
+      "submissions": {
+        "phone": {
+          "value": "+380333333333",
+          "at": "2026-04-01T19:13:49.008Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:13:49.008Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:13:49.008Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:13:57.254Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:13:57.258Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:13:58.996Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:14:01.484Z"
+        }
+      ]
+    },
+    "e4b636c05d76": {
+      "id": "e4b636c05d76",
+      "service": "abank",
+      "phone": "+380121212121",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:14:58.941Z",
+      "updatedAt": "2026-04-01T19:15:10.348Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121212121",
+          "at": "2026-04-01T19:14:58.941Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:14:58.941Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:14:58.941Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:15:03.081Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:15:03.087Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:15:04.933Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:15:06.825Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:15:08.753Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:15:10.348Z"
+        }
+      ]
+    },
+    "37b1ea77a393": {
+      "id": "37b1ea77a393",
+      "service": "abank",
+      "phone": "+380121211111",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:16:24.496Z",
+      "updatedAt": "2026-04-01T19:16:36.078Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121211111",
+          "at": "2026-04-01T19:16:24.496Z"
+        },
+        "age": {
+          "value": "5555",
+          "at": "2026-04-01T19:16:30.786Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:16:24.496Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:16:24.496Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:16:28.260Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:16:28.263Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T19:16:30.786Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:16:30.786Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:16:33.791Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:16:36.078Z"
+        }
+      ]
+    },
+    "3e3c83e27b28": {
+      "id": "3e3c83e27b28",
+      "service": "abank",
+      "phone": "+380939393993",
+      "status": "welcome",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:17:49.938Z",
+      "updatedAt": "2026-04-01T19:18:11.633Z",
+      "submissions": {
+        "phone": {
+          "value": "+380939393993",
+          "at": "2026-04-01T19:17:49.938Z"
+        },
+        "age": {
+          "value": "3333",
+          "at": "2026-04-01T19:17:58.042Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:17:49.938Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:17:49.938Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:17:55.167Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:17:55.170Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T19:17:58.043Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:17:58.043Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:01.338Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:04.167Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:06.134Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:08.229Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:10.077Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:18:11.633Z"
+        }
+      ]
+    },
+    "13a6b25ecf09": {
+      "id": "13a6b25ecf09",
+      "service": "abank",
+      "phone": "+380111111111",
+      "status": "welcome",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-01T19:19:29.171Z",
+      "updatedAt": "2026-04-01T19:30:09.372Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-01T19:19:29.171Z"
+        },
+        "age": {
+          "value": "5555",
+          "at": "2026-04-01T19:29:30.724Z"
+        },
+        "birth_year": {
+          "value": "12",
+          "at": "2026-04-01T19:27:32.771Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-01T19:19:29.171Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-01T19:19:29.171Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-01T19:19:37.033Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:19:37.045Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T19:19:39.769Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:19:39.769Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:19:43.672Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:19:45.952Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:19:48.191Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:26:02.737Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:26:04.511Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:26:05.800Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:26:27.813Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:26:41.280Z"
+        },
+        {
+          "type": "submission",
+          "step": "birth_year",
+          "at": "2026-04-01T19:27:32.771Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:27:32.771Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:27:36.280Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:27:38.633Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:27:40.659Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-01T19:29:30.724Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-01T19:29:30.724Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:29:33.034Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:29:35.477Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-01T19:30:09.372Z"
+        }
+      ]
+    },
+    "791b0ca859fa": {
+      "id": "791b0ca859fa",
+      "service": "acordbank",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "name",
+      "lastCompletedStep": "name",
+      "currentError": "",
+      "createdAt": "2026-04-02T09:19:37.038Z",
+      "updatedAt": "2026-04-02T09:19:37.428Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-02T09:19:37.038Z"
+        },
+        "name": {
+          "value": "asdasda",
+          "at": "2026-04-02T09:19:37.428Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T09:19:37.038Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T09:19:37.038Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T09:19:37.428Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T09:19:37.428Z"
+        }
+      ]
+    },
+    "0dff92f97d28": {
+      "id": "0dff92f97d28",
+      "service": "acordbank",
+      "phone": "+380111111111",
+      "status": "approved",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-02T09:22:18.121Z",
+      "updatedAt": "2026-04-02T10:03:29.670Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-02T09:26:18.094Z"
+        },
+        "name": {
+          "value": "фывфыв",
+          "at": "2026-04-02T09:26:18.094Z"
+        },
+        "age": {
+          "value": "1212",
+          "at": "2026-04-02T10:02:58.913Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T09:22:18.121Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T09:22:18.121Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T09:22:18.121Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T09:22:58.115Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-04-02T09:22:58.120Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:23:44.261Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T09:23:49.851Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T09:23:49.851Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T09:23:49.851Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:23:52.339Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:23:59.763Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:24:06.971Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:24:10.139Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:24:16.220Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-04-02T09:26:13.370Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T09:26:18.094Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T09:26:18.094Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T09:26:18.094Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T09:26:24.118Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-02T10:02:58.913Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:02:58.913Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-04-02T10:03:21.229Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:03:25.420Z"
+        },
+        {
+          "type": "status_change",
+          "status": "approved",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:03:29.670Z"
+        }
+      ]
+    },
+    "6ac61708b5a5": {
+      "id": "6ac61708b5a5",
+      "service": "acordbank",
+      "phone": "+380121212112",
+      "status": "name",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-02T10:03:39.819Z",
+      "updatedAt": "2026-04-02T10:03:43.196Z",
+      "submissions": {
+        "phone": {
+          "value": "+380121212112",
+          "at": "2026-04-02T10:03:39.819Z"
+        },
+        "name": {
+          "value": "121212",
+          "at": "2026-04-02T10:03:39.819Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T10:03:39.819Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T10:03:39.819Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T10:03:39.819Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T10:03:43.190Z"
+        },
+        {
+          "type": "status_change",
+          "status": "name",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:03:43.196Z"
+        }
+      ]
+    },
+    "e1f1069a8058": {
+      "id": "e1f1069a8058",
+      "service": "acordbank",
+      "phone": "+380111111111",
+      "status": "waiting",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "age",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-02T10:05:23.935Z",
+      "updatedAt": "2026-04-02T10:21:51.653Z",
+      "submissions": {
+        "phone": {
+          "value": "+380111111111",
+          "at": "2026-04-02T10:05:34.209Z"
+        },
+        "name": {
+          "value": "31в",
+          "at": "2026-04-02T10:05:34.209Z"
+        },
+        "age": {
+          "value": "1212",
+          "at": "2026-04-02T10:21:51.652Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T10:05:23.935Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T10:05:23.935Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T10:05:23.935Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T10:05:28.481Z"
+        },
+        {
+          "type": "status_change",
+          "status": "phone",
+          "source": "telegram_reject",
+          "at": "2026-04-02T10:05:28.487Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T10:05:34.209Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T10:05:34.209Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:05:34.209Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:05:37.350Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-02T10:21:51.653Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:21:51.653Z"
+        }
+      ]
+    },
+    "8500708617a4": {
+      "id": "8500708617a4",
+      "service": "acordbank",
+      "phone": "+380112121212",
+      "status": "birth_year",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "age",
+      "currentError": "",
+      "createdAt": "2026-04-02T10:23:54.790Z",
+      "updatedAt": "2026-04-02T10:32:40.165Z",
+      "submissions": {
+        "phone": {
+          "value": "+380112121212",
+          "at": "2026-04-02T10:23:54.790Z"
+        },
+        "name": {
+          "value": "asdmaks",
+          "at": "2026-04-02T10:23:54.790Z"
+        },
+        "age": {
+          "value": "1212121",
+          "at": "2026-04-02T10:30:23.274Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T10:23:54.790Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T10:23:54.790Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T10:23:54.790Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T10:24:04.956Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:24:04.964Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-02T10:24:14.760Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:24:14.760Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_reject",
+          "at": "2026-04-02T10:30:15.905Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-02T10:30:23.274Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:30:23.274Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:32:40.165Z"
+        }
+      ]
+    },
+    "ed142b1c036f": {
+      "id": "ed142b1c036f",
+      "service": "acordbank",
+      "phone": "+380130846562",
+      "status": "welcome",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "birth_year",
+      "currentError": "",
+      "createdAt": "2026-04-02T10:44:36.141Z",
+      "updatedAt": "2026-04-02T10:45:30.141Z",
+      "submissions": {
+        "phone": {
+          "value": "+380130846562",
+          "at": "2026-04-02T10:44:36.141Z"
+        },
+        "name": {
+          "value": "Ashot",
+          "at": "2026-04-02T10:44:36.141Z"
+        },
+        "age": {
+          "value": "111111",
+          "at": "2026-04-02T10:44:44.937Z"
+        },
+        "birth_year": {
+          "value": "222222",
+          "at": "2026-04-02T10:45:21.727Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T10:44:36.141Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T10:44:36.141Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T10:44:36.141Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T10:44:40.749Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:44:40.754Z"
+        },
+        {
+          "type": "submission",
+          "step": "age",
+          "at": "2026-04-02T10:44:44.937Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:44:44.937Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:44:49.887Z"
+        },
+        {
+          "type": "submission",
+          "step": "birth_year",
+          "at": "2026-04-02T10:45:21.727Z"
+        },
+        {
+          "type": "status_change",
+          "status": "waiting",
+          "source": "submit",
+          "at": "2026-04-02T10:45:21.727Z"
+        },
+        {
+          "type": "status_change",
+          "status": "welcome",
+          "source": "telegram_route",
+          "at": "2026-04-02T10:45:30.141Z"
+        }
+      ]
+    },
+    "a6ad7a761722": {
+      "id": "a6ad7a761722",
+      "service": "acordbank",
+      "phone": "+380333333333",
+      "status": "age",
+      "ownerTag": "@mustafa_92923",
+      "ownerId": "8336692170",
+      "pendingReviewStep": "",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-02T11:00:00.924Z",
+      "updatedAt": "2026-04-02T11:00:06.547Z",
+      "submissions": {
+        "phone": {
+          "value": "+380333333333",
+          "at": "2026-04-02T11:00:00.924Z"
+        },
+        "name": {
+          "value": "11111111111",
+          "at": "2026-04-02T11:00:00.924Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T11:00:00.924Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T11:00:00.924Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T11:00:00.924Z"
+        },
+        {
+          "type": "owner_assigned",
+          "ownerTag": "@mustafa_92923",
+          "source": "telegram",
+          "at": "2026-04-02T11:00:05.183Z"
+        },
+        {
+          "type": "status_change",
+          "status": "birth_year",
+          "source": "telegram_route",
+          "at": "2026-04-02T11:00:05.194Z"
+        },
+        {
+          "type": "status_change",
+          "status": "age",
+          "source": "telegram_route",
+          "at": "2026-04-02T11:00:06.547Z"
+        }
+      ]
+    },
+    "cdea49447220": {
+      "id": "cdea49447220",
+      "service": "acordbank",
+      "phone": "+380333333333",
+      "status": "waiting",
+      "ownerTag": "",
+      "ownerId": "",
+      "pendingReviewStep": "phone",
+      "lastCompletedStep": "phone",
+      "currentError": "",
+      "createdAt": "2026-04-02T11:01:26.433Z",
+      "updatedAt": "2026-04-02T11:01:26.433Z",
+      "submissions": {
+        "phone": {
+          "value": "+380333333333",
+          "at": "2026-04-02T11:01:26.433Z"
+        },
+        "name": {
+          "value": "222222222",
+          "at": "2026-04-02T11:01:26.433Z"
+        }
+      },
+      "history": [
+        {
+          "type": "created",
+          "status": "waiting",
+          "at": "2026-04-02T11:01:26.433Z"
+        },
+        {
+          "type": "submission",
+          "step": "phone",
+          "at": "2026-04-02T11:01:26.433Z"
+        },
+        {
+          "type": "submission",
+          "step": "name",
+          "at": "2026-04-02T11:01:26.433Z"
+        }
+      ]
+    }
+  },
+  "telegram": {
+    "lastUpdateId": 24735599
+  }
+}

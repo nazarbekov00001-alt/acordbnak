@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Confirmation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service" data-step="age" data-layout="sms-confirm">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page sms-page">
+      <section class="step-card sms-card">
+        <header class="sms-header">
+          <button class="sms-close" type="button" aria-label="Close">
+          </button>
+          <h1>Confirmation</h1>
+        </header>
+
+        <section class="sms-hero">
+          <p>Sign in to Internet-Banking from a new device.</p>
+          <p>Device management is available in</p>
+          <p> More &#8594; Trusted devices.</p>
+        </section>
+
+        <section class="sms-panel">
+          <div class="sms-timer" aria-label="Time remaining">
+            <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6.5v5.5H8.5"></path>
+            </svg>
+            <span id="smsTimerValue">5:00</span>
+          </div>
+
+          <div class="sms-progress" aria-hidden="true">
+            <span class="sms-progress-fill" id="smsTimerProgress"></span>
+          </div>
+
+          <p class="sms-copy">Enter the confirmation code sent to you in SMS.</p>
+
+          <form class="step-form sms-form" id="stepForm">
+            <label class="visually-hidden" for="stepValue">Confirmation code</label>
+            <input
+              id="stepValue"
+              name="value"
+              type="text"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              placeholder="Enter the code"
+              required
+            />
+            <p class="field-error" id="fieldError"></p>
+
+            <button class="submit-btn sms-submit is-inactive" type="submit" id="submitStepButton" disabled>
+              Confirm
+            </button>
+            <p class="status" id="statusMessage" aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="./flow.js?v=neutral-1"></script>
+  </body>
+</html>

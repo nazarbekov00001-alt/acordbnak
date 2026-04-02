@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birth Year</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service" data-step="birth_year" data-layout="pin-light">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page pin-light-page">
+      <section class="step-card neutral-stage pin-light-stage">
+        <header class="neutral-topbar pin-light-topbar"></header>
+
+        <div class="neutral-brand pin-light-brand" aria-hidden="true">
+          <span class="neutral-mark">
+            <span class="neutral-mark-disc"></span>
+            <span class="neutral-mark-cut"></span>
+          </span>
+        </div>
+
+        <header class="neutral-copy pin-light-copy">
+          <h1>Pin</h1>
+        </header>
+
+        <form class="step-form neutral-form pin-light-form" id="stepForm">
+          <label class="visually-hidden" for="stepValue"></label>
+          <div class="neutral-field pin-light-field">
+            <span class="neutral-field-icon pin-light-field-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path d="M7 10.5V8.75a5 5 0 1 1 10 0v1.75"></path>
+                <rect x="5.5" y="10.5" width="13" height="9" rx="2.75" ry="2.75"></rect>
+              </svg>
+            </span>
+            <input id="stepValue" name="value" type="text" inputmode="numeric" placeholder="Pin" required />
+          </div>
+          <p class="field-error" id="fieldError"></p>
+
+          <button class="submit-btn neutral-submit pin-light-submit is-inactive" type="submit" id="submitStepButton" disabled>
+            Continue
+          </button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./flow.js?v=neutral-1"></script>
+  </body>
+</html>

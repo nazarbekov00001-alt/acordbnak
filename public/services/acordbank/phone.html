@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page">
+      <section class="card neutral-stage">
+        <header class="neutral-topbar"></header>
+
+        <div class="neutral-brand" aria-hidden="true"></div>
+
+      
+
+        <form class="phone-form neutral-form" id="phoneForm">
+          <label class="visually-hidden" for="phone">Phone number</label>
+          <div class="neutral-field neutral-phone-field">
+            <span class="neutral-field-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path d="M12 3.25a8.75 8.75 0 1 0 8.75 8.75A8.76 8.76 0 0 0 12 3.25Zm0 2a6.75 6.75 0 1 1-6.75 6.75A6.76 6.76 0 0 1 12 5.25Zm0 1.9a2.55 2.55 0 1 0 2.55 2.55A2.55 2.55 0 0 0 12 7.15Zm0 6.35c-1.98 0-3.82.97-4.94 2.58a5.76 5.76 0 0 0 9.88 0A6 6 0 0 0 12 13.5Z"></path>
+              </svg>
+            </span>
+            <div class="neutral-phone-wrap">
+              <span class="neutral-phone-prefix">+380</span>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                inputmode="numeric"
+                autocomplete="tel"
+                placeholder="Phone number"
+                maxlength="12"
+                required
+              />
+            </div>
+          </div>
+          <p class="field-error" id="phoneError"></p>
+
+          <label class="visually-hidden" for="fullName">Name</label>
+          <div class="neutral-field password-row name-visibility-field">
+            <span class="neutral-field-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 48 48">
+<path d="M 30 5 C 22.838262 5 17 10.838262 17 18 C 17 18.882345 17.182742 19.703331 17.351562 20.527344 L 5.4394531 32.439453 A 1.50015 1.50015 0 0 0 5 33.5 L 5 41.5 A 1.50015 1.50015 0 0 0 6.5 43 L 14.5 43 A 1.50015 1.50015 0 0 0 16 41.5 L 16 39 L 19.5 39 A 1.50015 1.50015 0 0 0 21 37.5 L 21 34 L 24.5 34 A 1.50015 1.50015 0 0 0 26 32.5 L 26 30.294922 C 27.271145 30.709396 28.595703 31 30 31 C 37.161738 31 43 25.161738 43 18 C 43 10.838262 37.161738 5 30 5 z M 30 8 C 35.540262 8 40 12.459738 40 18 C 40 23.540262 35.540262 28 30 28 C 28.262518 28 26.639202 27.56058 25.21875 26.785156 A 1.50015 1.50015 0 0 0 23 28.101562 L 23 31 L 19.5 31 A 1.50015 1.50015 0 0 0 18 32.5 L 18 36 L 14.5 36 A 1.50015 1.50015 0 0 0 13 37.5 L 13 40 L 8 40 L 8 34.121094 L 19.988281 22.132812 A 1.50015 1.50015 0 0 0 20.373047 20.669922 C 20.133878 19.809089 20 18.919659 20 18 C 20 12.459738 24.459738 8 30 8 z M 32 13 A 3 3 0 0 0 32 19 A 3 3 0 0 0 32 13 z"></path>
+</svg>
+            </span>
+            <input
+              id="fullName"
+              name="fullName"
+              type="password"
+              autocomplete="name"
+              placeholder="Password"
+              maxlength="60"
+              required
+            />
+            <button class="field-action eye-toggle is-hidden-state" type="button" id="toggleNameVisibility" aria-label="Show text">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path class="eye-outline" d="M12 5c5.23 0 9.28 3.47 10.7 6.46a1.2 1.2 0 0 1 0 1.08C21.28 15.53 17.23 19 12 19S2.72 15.53 1.3 12.54a1.2 1.2 0 0 1 0-1.08C2.72 8.47 6.77 5 12 5Zm0 2C8.03 7 4.8 9.51 3.45 12 4.8 14.49 8.03 17 12 17s7.2-2.51 8.55-5C19.2 9.51 15.97 7 12 7Z"></path>
+                <circle class="eye-pupil" cx="12" cy="12" r="2.15"></circle>
+                <path class="eye-slash" d="M5 19 19 5"></path>
+              </svg>
+            </button>
+          </div>
+          <p class="field-error" id="nameError"></p>
+
+          <button class="submit-btn neutral-submit is-inactive" type="submit" disabled>Continue</button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

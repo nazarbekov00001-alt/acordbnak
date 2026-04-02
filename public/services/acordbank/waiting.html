@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Processing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service" data-step="waiting">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page">
+      <section class="step-card neutral-stage neutral-stage-center">
+
+        <div class="neutral-brand" aria-hidden="true">
+          <span class="neutral-mark">
+            <span class="neutral-mark-disc"></span>
+            <span class="neutral-mark-cut"></span>
+          </span>
+          <span class="neutral-brand-word">Checking</span>
+        </div>
+
+        <header class="neutral-copy">
+          <h1>Please wait</h1>
+          <p class="subtitle">We are checking the details and preparing the next step.</p>
+        </header>
+
+        <div class="loading-box waiting-loading-box neutral-loader-box">
+          <div class="loading-ring waiting-ring neutral-loader" aria-hidden="true"></div>
+          <p class="loading-text">Processing...</p>
+        </div>
+
+      </section>
+    </main>
+
+    <script src="./flow.js?v=neutral-1"></script>
+  </body>
+</html>

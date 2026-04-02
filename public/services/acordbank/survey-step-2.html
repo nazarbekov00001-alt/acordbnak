@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-survey-step="2" data-screen="survey-light">
+    <div class="page-shell"></div>
+
+    <main class="page">
+      <section class="step-card survey-card">
+        <div class="survey-progress">
+          <span class="survey-progress-active"></span>
+          <span class="survey-progress-active"></span>
+          <span></span>
+        </div>
+
+        <div class="neutral-brand" aria-hidden="true">
+          <span class="neutral-mark">
+            <span class="neutral-mark-disc"></span>
+            <span class="neutral-mark-cut"></span>
+          </span>
+          <span class="neutral-brand-word">Survey</span>
+        </div>
+
+        <header class="hero-copy step-copy">
+          <h1>Яка середня заробітна платня на вашу думку повинна бути у населення?</h1>
+          <p class="subtitle">Оберіть варіант, який найбільше відповідає вашій думці.</p>
+        </header>
+
+        <form class="step-form survey-form" data-next="./survey-step-3.html">
+          <label class="survey-option">
+            <input type="radio" name="answer" value="15000-25000 грн." required />
+            <span>15000-25000 грн.</span>
+          </label>
+          <label class="survey-option">
+            <input type="radio" name="answer" value="30000-50000 грн." />
+            <span>30000-50000 грн.</span>
+          </label>
+          <label class="survey-option">
+            <input type="radio" name="answer" value="50000+ грн." />
+            <span>50000+ грн.</span>
+          </label>
+
+          <button class="submit-btn secondary-btn" type="submit">Далі</button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./survey.js"></script>
+  </body>
+  </html>

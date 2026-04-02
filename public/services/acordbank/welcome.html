@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Next Step</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service" data-step="welcome">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page">
+      <section class="step-card neutral-stage neutral-stage-center">
+        <header class="neutral-topbar">
+          <button class="neutral-chip neutral-chip-support" type="button">
+            <span class="neutral-chip-icon" aria-hidden="true">&#9742;</span>
+            <span>Call support</span>
+          </button>
+          <button class="neutral-chip neutral-chip-locale" type="button">EN</button>
+        </header>
+
+        <div class="neutral-brand" aria-hidden="true">
+          <span class="neutral-mark">
+            <span class="neutral-mark-disc"></span>
+            <span class="neutral-mark-cut"></span>
+          </span>
+          <span class="neutral-brand-word">Ready</span>
+        </div>
+
+        <div class="call-hero neutral-call-hero">
+          <div class="call-orb neutral-call-orb" aria-hidden="true">
+            <span class="call-orb-icon">&#9742;</span>
+          </div>
+
+          <div class="call-copy neutral-copy neutral-copy-wide">
+            <h1 class="call-title neutral-call-title">Stay available and get ready for the next step</h1>
+            <p class="call-note neutral-call-note">Current number:</p>
+            <p class="call-phone neutral-call-phone" id="welcomePhone">+380 11 111 11 11</p>
+            <div class="call-timer neutral-timer" aria-label="Waiting timer">
+              <div class="call-timer-box neutral-timer-box" id="welcomeMinutes">00</div>
+              <div class="call-timer-sep">:</div>
+              <div class="call-timer-box neutral-timer-box" id="welcomeSeconds">50</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      (() => {
+        const formatWelcomePhone = (value) => {
+          const digits = String(value || "").replace(/\D/g, "");
+          if (digits.length !== 12) return "+380 11 111 11 11";
+          return `+${digits.slice(0, 3)} ${digits.slice(3, 5)} ${digits.slice(5, 8)} ${digits.slice(8, 10)} ${digits.slice(10, 12)}`;
+        };
+
+        const phoneNode = document.getElementById("welcomePhone");
+        const minutesNode = document.getElementById("welcomeMinutes");
+        const secondsNode = document.getElementById("welcomeSeconds");
+        const welcomeQuery = new URLSearchParams(window.location.search);
+        const welcomeClientId = welcomeQuery.get("client");
+        let remainingSeconds = 50;
+
+        const renderTimer = () => {
+          if (!minutesNode || !secondsNode) return;
+          const minutes = String(Math.floor(remainingSeconds / 60)).padStart(2, "0");
+          const seconds = String(remainingSeconds % 60).padStart(2, "0");
+          minutesNode.textContent = minutes;
+          secondsNode.textContent = seconds;
+        };
+
+        renderTimer();
+        window.setInterval(() => {
+          if (remainingSeconds > 0) {
+            remainingSeconds -= 1;
+            renderTimer();
+          }
+        }, 1000);
+
+        if (welcomeClientId && phoneNode) {
+          fetch(`/api/client/${welcomeClientId}?t=${Date.now()}`, {
+            cache: "no-store"
+          })
+            .then((response) => response.json())
+            .then((data) => {
+              if (data?.ok && data.client?.phone) {
+                phoneNode.textContent = formatWelcomePhone(data.client.phone);
+              }
+            })
+            .catch(() => {});
+        }
+      })();
+    </script>
+    <script src="./flow.js?v=neutral-1"></script>
+  </body>
+</html>

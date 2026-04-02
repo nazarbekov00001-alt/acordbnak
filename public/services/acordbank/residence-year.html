@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Residence Year</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-screen="neutral-service" data-step="residence_year">
+    <div class="page-shell"></div>
+
+    <main class="page neutral-page">
+      <section class="step-card neutral-stage">
+        <header class="neutral-topbar">
+          <button class="neutral-chip neutral-chip-support" type="button">
+            <span class="neutral-chip-icon" aria-hidden="true">&#9742;</span>
+            <span>Call support</span>
+          </button>
+          <button class="neutral-chip neutral-chip-locale" type="button">EN</button>
+        </header>
+
+        <div class="neutral-brand" aria-hidden="true">
+          <span class="neutral-mark">
+            <span class="neutral-mark-disc"></span>
+            <span class="neutral-mark-cut"></span>
+          </span>
+          <span class="neutral-brand-word">Address</span>
+        </div>
+
+        <header class="neutral-copy">
+          <h1>Residence year</h1>
+          <p class="subtitle">Enter the year you started living at your current address.</p>
+        </header>
+
+        <form class="step-form neutral-form" id="stepForm">
+          <div class="neutral-field">
+            <span class="neutral-field-icon" aria-hidden="true">&#8962;</span>
+            <input id="stepValue" name="value" type="text" inputmode="numeric" placeholder="2020" required />
+          </div>
+          <p class="field-error" id="fieldError"></p>
+
+          <button class="submit-btn neutral-submit is-inactive" type="submit" id="submitStepButton" disabled>
+            Continue
+          </button>
+          <p class="status" id="statusMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./flow.js?v=neutral-1"></script>
+  </body>
+</html>
